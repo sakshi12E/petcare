@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+
+  /* Colors: */
+  --unnamed-color-ff6752: #FF6752;
+  --unnamed-color-4487ff: #4487FF;
+  --unnamed-color-f8f8f8: #F8F8F8;
+  --unnamed-color-00225c: #00225C;
+  --unnamed-color-808080: #808080;
+  --unnamed-color-7569de: #7569DE;
+  --unnamed-color-fe6845: #FE6845;
+  --unnamed-color-ffa046: #FFA046;
+  --unnamed-color-9ecb45: #9ECB45;
+  --unnamed-color-fd6845: #FD6845;
+  --unnamed-color-b1bbcd: #B1BBCD;
+}
+
+* {}
+
+.first-section {
+  width: 100%;
+  height: 100%;
+  background-color: #F3F6FB;
+  background-image: url("images/group\ 76.png");
+  background-repeat: no-repeat;
+  background-size: 112% 128%;
+  background-position-x: 65%;
+  background-position-y: 149%;
+  overflow: visible;
+
+}
+
+.logo-img {
+  display: flex;
+  width: 50px;
+  height: 60px;
+}
+
+.textIt {
+  color: hsl(0, 25%, 97%);
+}
+
+.MainText {
+  color: #f9fafb;
+  margin-top: -100px;
+  font-weight: 300;
+  font-size: 60px;
+  font-family: 'Poppins', 'Roboto', sans-serif;
+
+}
+
+.MainText1 {
+  color: #fbf5f5;
+  font-weight: 400;
+  font-family: 'Poppins', 'Roboto', sans-serif;
+}
+
+.btn1 {
+  font-size: 13px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.Contact {
+  color: #fbf9f9;
+  font-weight: 400;
+  font-family: 'Poppins', 'Roboto', sans-serif;
+}
+
+.dog-circle img {
+  margin-top: 2px;
+  margin-right: 2px;
+  width: 500px;
+  height: 600px;
+  opacity: 1;
+}
+
+.second-section {
+  background-color: #F3F6FB;
+  background-image: url("images/bottom\ image.png");
+  background-repeat: no-repeat;
+  background-size: 176% 167%;
+  background-position-x: 53%;
+  background-position-y: 6%;
+  overflow: visible;
+  position: relative;
+  margin-top: -50px;
+  padding-top: 100px;
+}
+
+.container-part {}
+
+.services {
+  color: #FD6845;
+  padding-bottom: 10px;
+  font-size: 30px;
+  margin-left: 70px;
+  font-family: 'Poppins', 'Roboto', sans-serif;
+}
+
+.services1 {
+  color: #808080;
+  margin-left: 70px;
+  padding-bottom: 10px;
+  font-size: 18px;
+  font-family: 'Poppins', 'Roboto', sans-serif;
+}
+
+.services2 {
+  color: #FD6845;
+  margin-left: 70px;
+  font-family: 'Poppins', 'Roboto', sans-serif;
+}
+
+.zip-container {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  margin-left: 70px;
+  border-radius: 50px;
+  padding: 2px;
+  width: 180px;
+  height: 40px;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.zip-input {
+  padding-right: 50px;
+  background: #FFFFFF;
+  box-shadow: 0px 3px 6px #00000029;
+  border-radius: 50px;
+  opacity: 1;
+}
+
+.zip-btn {
+  border-radius: 50% !important;
+  position: absolute;
+  top: 50%;
+  right: 5px;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.zip-container button:hover {
+  background: #ff4a36;
+}
+
+.card-body {}
+
+.dog-image-card {
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0px;
+  padding-left: 99px;
+  padding-right: 114px;
+
+}
+
+.dog-card {
+  background: #FFFFFF;
+  box-shadow: 0px 3px 6px #00000029;
+  border-radius: 20px;
+  opacity: 1;
+  margin-bottom: 20px;
+
+
+}
+
+.dog-img {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-title {
+  font-size: 15px;
+  color: #808080;
+  margin-top: 15px;
+  font-family: 'Poppins', 'Roboto', sans-serif;
+
+}
+
+@media (max-width: 500px) {
+  .first-section {
+    background-size: 181% 57%;
+    background-position-x: 60%;
+    background-position-y: -36%;
+  }
+
+  .MainText {
+    margin-top: 10PX;
+    font-size: 30px;
+    font-weight: 500;
+    color: black;
+    text-align: start;
+    font-family: 'Poppins', 'Roboto', sans-serif;
+  }
+
+  .MainText1 {
+    font-size: 12px;
+    color: black;
+    text-align: start;
+    font-family: 'Poppins', 'Roboto', sans-serif;
+  }
+
+  .Contact {
+    font-family: 'Poppins', 'Roboto', sans-serif;
+    font-weight: 300;
+    color: black;
+    font-size: 10px;
+  }
+
+  .dog-circle img {
+    width: 220px;
+    height: auto;
+    margin-left: 70px;
+    margin-top: -70px;
+  }
+
+  .btn1 {
+    font-size: 12px;
+    font-family: 'Poppins', 'Roboto', sans-serif;
+    margin-bottom: 20px;
+  }
+
+  .second-section {
+    padding-top: 0px;
+    background-size: 150% 56%;
+    background-position-x: 41%;
+    background-position-y: 154%;
+  }
+
+  .services {
+    margin-left: 6px;
+    font-family: 'Poppins', 'Roboto', sans-serif;
+
+  }
+
+  .services1 {
+    margin-left: 6px;
+    font-size: 14px;
+    font-family: 'Poppins', 'Roboto', sans-serif;
+  }
+
+  .services2 {
+    margin-left: 6px;
+    font-size: 12px;
+    font-family: 'Poppins', 'Roboto', sans-serif;
+  }
+
+  .zip-container {
+    margin-left: 8px;
+  }
+
+  .dog-image-card {
+    margin-top: 30px;
+    padding-right: 34px;
+    padding-left: 16px;
+    padding-top: 50px;
+  }
+
+  .dog-card {
+    background: #FFFFFF;
+    box-shadow: 0px 3px 6px #00000029;
+    border-radius: 20px;
+    opacity: 1;
+    margin-bottom: 10px;
+
+  }
+
+  .dog-img {
+    width: 40px;
+    height: 40px;
+
+  }
+
+  .card-title {
+    font-size: 13px;
+    font-family: 'Poppins', 'Roboto', sans-serif;
+    margin-bottom: 7px;
+
+  }
+}
+
+@media screen and (min-width:500px) and (max-width:800px) {
+  .first-section {
+
+    background-size: 116% 130;
+    background-position-x: 25%;
+    background-position-y: 136%;
+  }
+
+  .MainText {
+
+    margin-top: -22px;
+    font-size: 35px;
+    font-weight: 500;
+    word-spacing: 2px;
+    color: black;
+    text-align: start;
+    line-height: 1.2;
+    font-family: 'Poppins', 'Roboto', sans-serif;
+  }
+
+  .MainText1 {
+    margin-left: 10px;
+    font-size: 12px;
+    color: black;
+    text-align: start;
+    font-family: 'Poppins', 'Roboto', sans-serif;
+
+  }
+
+  .btn1 {
+    margin-bottom: 20px;
+  }
+
+  .Contact {
+    font-family: 'Poppins', 'Roboto', sans-serif;
+    font-weight: 300;
+    font-size: 12px;
+    color: black;
+  }
+
+  .dog-circle img {
+    max-width: 330px;
+    height: auto;
+    margin-top: -50px;
+  }
+
+  .second-section {
+    padding-top: 0px;
+    background-size: 150% 56%;
+    background-position-x: 41%;
+    background-position-y: 154%;
+  }
+
+  .services {
+    margin-top: -64px;
+    margin-left: 20px;
+  }
+
+  .services1 {
+    margin-top: 5px;
+    margin-left: 20px;
+  }
+
+  .services2 {
+    margin-left: 20px;
+  }
+
+  .zip-container {
+    margin-left: 20px;
+  }
+
+  .dog-image-card {
+    padding-left: 26px;
+    padding-right: 24px;
+  }
+
+  .dog-card {
+    border-radius: 20px;
+    background: #FFFFFF;
+    box-shadow: 0px 3px 6px #00000029;
+
+    margin-top: 10px;
+
+  }
+
+  .dog-img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: -2px;
+  }
+}
+
+@media (max-width:1024px) {
+  .dog-image-card {
+    padding-left: 26px;
+    padding-right: 24px;
+  }
+
+  .dog-card {
+    border-radius: 20px;
+    background: #FFFFFF;
+    box-shadow: 0px 3px 6px #00000029;
+
+    margin-top: 10px;
+  }
+}
